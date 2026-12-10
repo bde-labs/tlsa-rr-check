@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tlsa-rr-check"
+version = "0.1.0"
+description = "Check one saved TLSA line for usage, selector, matching type, and hash length."
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = []
+keywords = ["tlsa", "dane", "dns", "rfc6698", "certificate", "hash", "security"]
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/tlsa-rr-check"
+Issues = "https://github.com/bde-labs/tlsa-rr-check/issues"
+
+[project.scripts]
+tlsa-rr-check = "tlsa_rr_check.cli:main"
+
+[tool.setuptools]
+packages = ["tlsa_rr_check"]
